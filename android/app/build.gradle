@@ -46,6 +46,8 @@ android {
     }
     lintOptions {
         baseline file("lint-baseline.xml")
+        // Lint reports this check a second time for capacitor.build.gradle, at a line that file does not have, and the SARIF report then crashes.
+        disable 'NotShrinkingResources'
     }
 }
 
