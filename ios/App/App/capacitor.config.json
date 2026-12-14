@@ -16,7 +16,6 @@
 				"github.com",
 				"google.com",
 				"microsoft.com",
-				"playgames.google.com",
 				"twitter.com",
 				"yahoo.com",
 				"phone"
@@ -27,10 +26,12 @@
 	"experimental": {
 		"ios": {
 			"spm": {
-				"packageOptions": {
-					"@capacitor-firebase/authentication": {
-						"symlink": true
-					}
+				"swiftToolsVersion": "6.1",
+				"packageTraits": {
+					"@capacitor-firebase/authentication": [
+						"Google",
+						"Facebook"
+					]
 				}
 			}
 		}

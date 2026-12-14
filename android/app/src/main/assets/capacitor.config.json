@@ -16,12 +16,24 @@
 				"github.com",
 				"google.com",
 				"microsoft.com",
-				"playgames.google.com",
 				"twitter.com",
 				"yahoo.com",
 				"phone"
 			]
 		}
 	},
-	"cordova": {}
+	"cordova": {},
+	"experimental": {
+		"ios": {
+			"spm": {
+				"swiftToolsVersion": "6.1",
+				"packageTraits": {
+					"@capacitor-firebase/authentication": [
+						"Google",
+						"Facebook"
+					]
+				}
+			}
+		}
+	}
 }
